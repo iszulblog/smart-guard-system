@@ -136,6 +136,7 @@ if (countGuards.count === 0) {
   insertGuard.run('SG-102', 'FIRDAUS RAZAK', '+6013-9876543', '2345', 'POST-02', '08:00', '20:00', 'ACTIVE', new Date().toISOString());
   insertGuard.run('SG-103', 'SURESH RAMAN', '+6017-5544332', '3456', 'POST-03', '20:00', '08:00', 'ACTIVE', new Date().toISOString());
   insertGuard.run('SG-104', 'AZMAN HASHIM', '+6019-1122334', '4567', 'POST-01', '20:00', '08:00', 'ACTIVE', new Date().toISOString());
+  insertGuard.run('SG-105', 'HAFIZUDDIN ZAINAL', '+6014-7788990', '5678', 'POST-02', '20:00', '08:00', 'ACTIVE', new Date().toISOString());
 }
 
 const countSettings = db.prepare('SELECT count(*) as count FROM settings').get() as { count: number };
