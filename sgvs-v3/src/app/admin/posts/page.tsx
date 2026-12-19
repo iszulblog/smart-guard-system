@@ -361,7 +361,7 @@ export default function PostsManagement() {
                 <input
                   type="range"
                   min={15}
-                  max={100}
+                  max={500}
                   step={5}
                   value={formPostRadius}
                   onChange={(e) => setFormPostRadius(parseInt(e.target.value))}
@@ -369,8 +369,8 @@ export default function PostsManagement() {
                 />
                 <div className="flex justify-between text-[10px] text-slate-400 mt-0.5">
                   <span>15m (Tight Gate)</span>
-                  <span>50m (Building)</span>
-                  <span>100m (Perimeter)</span>
+                  <span>250m (Compound)</span>
+                  <span>500m (Large Site)</span>
                 </div>
               </div>
 
